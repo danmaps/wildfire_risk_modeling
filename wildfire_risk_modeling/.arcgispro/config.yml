@@ -1,0 +1,10 @@
+# ArcGIS Pro CLI Export Configuration
+# This file controls how the add-in exports data
+
+# Auto-export on project open (default: false)
+autoExportEnabled: false
+autoExportLocalOnly: true
+autoExportMaxLayers: 50
+exportImages: true
+exportNotebooks: true
+exportFields: true
